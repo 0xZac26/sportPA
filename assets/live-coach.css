@@ -1,0 +1,37 @@
+.coach-dock {
+  position: absolute;
+  z-index: 2;
+  bottom: 6px;
+  left: 4%;
+  width: 92%;
+}
+.coach-dock .live-note {
+  position: static;
+  width: 100%;
+}
+.coach-categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #101516e6;
+  border: 1px solid #ffffff24;
+  border-radius: 24px;
+  padding: 4px;
+  max-width: 380px;
+  margin: 0 auto 8px;
+}
+.coach-categories button {
+  min-height: 38px;
+  border-radius: 22px;
+  font-weight: 600;
+}
+.coach-categories [aria-pressed=true] {
+  color: #101516;
+  background: var(--lime);
+}
+.cam-top label:focus-within {
+  outline: 2px solid var(--lime);
+}
+@media (max-height: 480px) {
+  .coach-categories { margin-bottom: 4px; }
+  .coach-categories button { min-height: 30px; }
+}
