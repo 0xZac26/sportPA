@@ -146,3 +146,15 @@
   .exercise-panel { padding-inline: 10px; }
   .exercise-scroll .exercise-options { gap: 4px; }
 }
+.coach-dock .voice-help {
+  display: flex;
+  margin: 0 auto 6px;
+  min-height: 34px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #f5f7f8;
+  background: #101516df;
+  border: 1px solid #ffffff30;
+}
+.coach-dock .voice-help[data-mode=blocked] { color: var(--lime); }
