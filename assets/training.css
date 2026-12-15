@@ -1,0 +1,148 @@
+.coach-dock {
+  position: absolute;
+  z-index: 2;
+  bottom: 6px;
+  left: 4%;
+  width: 92%;
+}
+.coach-dock .live-note {
+  position: static;
+  width: 100%;
+}
+.home .fitness-choice {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  color: #472c24;
+  background: #fff9;
+  border: 1px solid #a0462a24;
+  border-radius: 15px;
+  min-height: 48px;
+  padding: 0 17px;
+  margin-bottom: 12px;
+  font-weight: 650;
+}
+.fitness-choice span:last-child { color: #923e24; font-size: 13px; }
+.fitness-choice i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 9px;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: rotate(45deg);
+}
+.exercise-menu {
+  width: min(100%, 480px);
+  max-height: none;
+  color: #211b18;
+  background: #fffaf6;
+}
+.exercise-panel {
+  display: flex;
+  flex-direction: column;
+  max-height: 92dvh;
+  padding: 14px 20px calc(18px + env(safe-area-inset-bottom));
+}
+.exercise-panel h2 { font-size: 21px; }
+.exercise-panel .spread button { font-size: 25px; width: 42px; height: 42px; }
+.exercise-scroll {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  align-content: start;
+  gap: 0 8px;
+  overflow: auto;
+  padding-block: 8px;
+}
+.exercise-scroll section .exercise-options { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.exercise-icon { width: 58px; height: clamp(30px,4.7dvh,44px); max-width: 100%; }
+.motion-arrow { stroke: #be5424; }
+[aria-pressed=true] .motion-arrow { stroke: #ffb584; }
+.fitness-choice span:first-child { display: flex; gap: 9px; align-items: center; }
+.fitness-choice .exercise-icon { width: 37px; height: 33px; }
+.exercise-options button:not(:only-child) {
+  flex-direction: column;
+  padding: 6px 0;
+  gap: 4px;
+  font-size: clamp(12px,3.5vw,14px);
+}
+.exercise-panel h3 { font-size: 13px; color: #74594d; margin: 10px 0 5px; }
+.exercise-options {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 8px;
+}
+.exercise-options button {
+  background: #f3ebe5;
+  border-radius: 12px;
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.exercise-options button:only-child { grid-column: 1/-1; }
+.exercise-options [aria-pressed=true] { background: #232522; color: #fff; }
+.exercise-menu button:focus-visible,.home .fitness-choice:focus-visible { outline-color: #ad4824; }
+.exercise-panel p { margin: 7px 0 14px; color: #705249; min-height: 44px; line-height: 1.6; }
+.exercise-panel .primary { background: #ffb584; flex-shrink: 0; min-height: 48px; border-radius: 14px; }
+.upload-choice .side { margin-block: 10px; }
+@media (max-height: 570px) {
+  .home .fitness-choice { min-height: 38px; margin-bottom: 6px; }
+  .exercise-panel { padding-block: 4px 10px; }
+  .exercise-panel p { font-size: 12px; min-height: 0; margin: 4px 0; }
+}
+.cam-view > .picture-picker {
+  position: absolute;
+  top: 72px;
+  right: 15px;
+  z-index: 2;
+  height: 31px;
+  font-size: 12px;
+  color: var(--lime);
+  background: #101516e6;
+  padding-inline: 13px;
+  border-radius: 20px;
+}
+.upload-heading { margin-bottom: 8px; }
+.upload-heading .picture-picker { color: var(--lime); min-height: 34px; }
+.exercise-menu { text-align: left; }
+.exercise-menu h2 { margin: 0; }
+.exercise-menu:modal { touch-action: auto; }
+@media (orientation:landscape) and (max-height:560px) {
+  .cam-view > .picture-picker { top: 52px; }
+}
+@media (max-height: 700px) {
+  .exercise-menu .exercise-panel { padding: 6px 14px max(10px,env(safe-area-inset-bottom)); }
+  .exercise-panel h3 { margin: 6px 0 4px; }
+  .exercise-scroll { padding-block: 4px; }
+  .exercise-panel .exercise-icon { height: 32px; }
+  .exercise-options button:not(:only-child) { padding: 5px 0; gap: 2px; }
+  .exercise-panel p { margin: 6px 0 8px; font-size: 13px; }
+}
+
+.home .sport-switch { grid-template-columns: repeat(5,1fr); }
+.home .fitness-choice { color: #17211d; border-color: #0001; }
+.fitness-choice span:last-child, .home .motion-arrow { color: var(--deep); }
+.home .fitness-choice .motion-arrow { stroke: var(--deep); }
+.menu-tennis { background:#f3f9ff; --ink:#285883; --tint:#deedfc; --bright:#afd7ff; }
+.menu-golf { background:#f8fbea; --ink:#47651e; --tint:#ebf2d6; --bright:#cef15f; }
+.stroke-options { margin:14px 0; overflow:auto; }
+.stroke-options button { background:var(--tint); color:var(--ink); }
+.stroke-options .exercise-icon { width:100px; height:clamp(50px,10vh,80px); margin:7px 0; }
+.stroke-options .motion-arrow { stroke:var(--ink); }
+.stroke-options [aria-pressed=true] { background:#171c19; color:white; }
+.stroke-options [aria-pressed=true] .motion-arrow { stroke:var(--bright); }
+.exercise-panel .stroke-options ~ p { color:var(--ink); }
+.exercise-panel .stroke-options ~ .primary { background:var(--bright); }
+.soon { text-align:center; padding:clamp(15px,5vh,46px) 0; }
+.soon h1 { margin:0 0 10px; font-size:clamp(30px,5vh,44px); letter-spacing:-1px; }
+.soon p { color:var(--deep); }
+.cam-top label:focus-within { outline:2px solid var(--lime); }
+.exercise-scroll .exercise-options button:not(:only-child) {
+  font-size: clamp(11px,3.25vw,14px);
+  letter-spacing: -.03em;
+}
+@media (max-width: 365px) {
+  .exercise-panel { padding-inline: 10px; }
+  .exercise-scroll .exercise-options { gap: 4px; }
+}
